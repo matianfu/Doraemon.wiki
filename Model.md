@@ -1,29 +1,45 @@
-# User
+# Terminology
 
-A User is a human being.
+**User**
 
-# Local Account (LA)
+A Human Being 
 
-A Local Account is represented by a UUID.
+**Host**
 
-A LA has the following properties:
+A Nas Device
 
-* displayName: a string
-* password: an encrypted string
+**Device**
 
-# Host Device (Sink)
+A computer, tablet, mobile phone, usb drive, digital cameras. A Device can have two roles: it's a data generation device, and a host browsing device.
 
-A host device is a NAS device.
+**Cloud**
 
-# Client Device (Source)
+The cloud service
 
-A client device is defined ...
+**Cloud User Account**
 
-# Drive
+An user account for User accessing cloud.
 
-A Drive contains a file system, it has single root folder, a hierarchy of folders, and files located in certain folders.
+**Host User Account**
 
-A Drive is typically 
+A Host Account for User accessing Host.
 
+**Host Device Account**
 
+A Host Account for Device accessing Host. 
 
+**Drive**
+
+A File System, containing a root directory, sub-directories, and files. A Drive can reside in both host and device.
+
+**Folders & Files**
+
+Folders and Files resides only in Drive. 
+
+Each folder or file will be assigned to a UUID when stored in Host.
+
+Each folder or file can be assigned to a **Permission**. A Permission contains one or more Host User Account lists, each list corresponding to a specific **Operation**, such as Write, Read, etc.
+
+**Resource**
+
+A resource can be any data file or record, including a contact, a phone call record, etc.
