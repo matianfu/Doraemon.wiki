@@ -28,6 +28,8 @@ A Host Account for User accessing Host.
 
 A Host Account for Device accessing Host.
 
+A Device Account abstraction is required because there are devices cannot be assigned to one user, such as mobile devices (tablets for example) or digital cameras, which are shared by several users.
+
 **Resource**
 
 A resource can be any data file or record, including a contact, a phone call record, etc.
