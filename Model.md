@@ -23,5 +23,7 @@ A client device is defined ...
 
 A Drive contains a file system, it has single root folder, a hierarchy of folders, and files located in certain folders.
 
+A Drive is typically 
+
 
 
