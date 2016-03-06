@@ -64,11 +64,18 @@ Files should be considered as a binding of location and permission to resource. 
 
 File UUID should not be confused with resource Digest. If a file is updated (written). It's UUID is not changed (location and permission), but the Digest should be re-calculated, indicating that the File is now binding to another resource.
 
-**Backup**
+**Backup, Source & Sink**
 
-Backup is a uni-directional sync. It's better to be described as source to sink data flow.
+Data flows from device to host (source to sink).
 
-**Sync**
+Noting that for mobile devices, it's not a bi-directional sync model. It's a uni-directional model. Photos and Videos always go to Host and then user browsing the host. The latter has nothing to do with data sync. It's just browsing and data caching.
 
-Sync is bi-directional data flow.
+There are two different backup strategy:
+
+1) Data flows from Device to Host. If data is deleted from Device locally, the corresponding copy won't be deleted on Host, unless the user explicitly do so. This is suitable for media backup on mobile devices.
+
+2) Data flows from Device to Host. If data is deleted from Device locally, the corresponding copy will be deleted on Host. This is the traditional uni-directional backup.
+
+
+
 
