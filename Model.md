@@ -74,7 +74,17 @@ There are two different backup strategy:
 
 1) Data flows from Device to Host. If data is deleted from Device locally, the corresponding copy won't be deleted on Host, unless the user explicitly do so. This is suitable for media backup on mobile devices.
 
-2) Data flows from Device to Host. If data is deleted from Device locally, the corresponding copy will be deleted on Host. This is the traditional uni-directional backup.
+2) Data flows from Device to Host. If data is deleted from Device locally, the corresponding copy will be deleted on Host. This is the traditional uni-directional backup. The purpose is when Device is reset, the data can be **Restored** to it's latest version.
+
+2.1) If version control is implemented on Host, the Device can be restored to any previous copy.
+
+**Sync**
+
+Sync is bi-directional data flow. It happens between Device and Host, or even Host to Host. Multiple device data sync requires a central server to record all operation histories. Essentially it's a multiple client pub-sub. 
+
+Peer-to-peer sync is also possible (like git) but requires each device has roomy storage space, which is seldom the case in our situation. So this won't be considered in near future.
+
+
 
 
 
