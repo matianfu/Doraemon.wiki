@@ -26,7 +26,27 @@ A Host Account for User accessing Host.
 
 **Host Device Account**
 
-A Host Account for Device accessing Host. 
+A Host Account for Device accessing Host.
+
+**Resource**
+
+A resource can be any data file or record, including a contact, a phone call record, etc.
+
+A Digest is calculated for each resource, to uniquely identify this resource. It's globally unique.
+
+**Library**
+
+A library is a collection of Resources.
+
+**Stream**
+
+A stream is a stream of Resources. 
+
+Streams can be published and subscribed.
+
+**Group**
+
+A group is a group of Resources. Group can be shared to multiple users for adding, removing, editing etc.
 
 **Drive**
 
@@ -40,6 +60,15 @@ Each folder or file will be assigned to a UUID when stored in Host.
 
 Each folder or file can be assigned to a **Permission**. A Permission contains one or more Host User Account lists, each list corresponding to a specific **Operation**, such as Write, Read, etc.
 
-**Resource**
+Files should be considered as a binding of location and permission to resource. Or we can say files are **Instance** of resource.
 
-A resource can be any data file or record, including a contact, a phone call record, etc.
+File UUID should not be confused with resource Digest. If a file is updated (written). It's UUID is not changed (location and permission), but the Digest should be re-calculated, indicating that the File is now binding to another resource.
+
+**Backup**
+
+Backup is a uni-directional sync. It's better to be described as source to sink data flow.
+
+**Sync**
+
+Sync is bi-directional data flow.
+
